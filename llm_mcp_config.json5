@@ -40,6 +40,7 @@
     "Fetch the raw HTML content from bbc.com and tell me the titile",
     // "Search for 'news in California' and show the first hit",
     // "Tell me about my authenticated GitHub profile",
+    // "List my Floo apps and show their latest deploys",
     // "Tell me about my authenticated Notion account",
   ],
 
@@ -85,6 +86,18 @@
     //   "url": "https://api.githubcopilot.com/mcp/",
     //   "headers": {
     //     "Authorization": "Bearer ${GITHUB_PERSONAL_ACCESS_TOKEN}"
+    //   }
+    // },
+
+    // // Floo: build and run production web apps with your agent:
+    // // hosting, Postgres, auth, scheduled jobs and storage, managed through MCP
+    // // https://getfloo.com/docs/guides/mcp
+    // "floo": {
+    //   // To avoid auto protocol fallback, specify the protocol explicitly when using authentication
+    //   "type": "http",
+    //   "url": "https://api.getfloo.com/mcp",
+    //   "headers": {
+    //     "Authorization": "Bearer ${FLOO_KEY}"
     //   }
     // },
 
